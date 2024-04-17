@@ -4,7 +4,7 @@
 &nbsp;
 
 ## Algorhythmidi Is Now On Youtube & Spotify!
-### [Youtube](www.youtube.com/channel/UCVU-bWvPbXxodLzLDLv7sdA)
+### [Youtube](https://www.youtube.com/channel/UCVU-bWvPbXxodLzLDLv7sdA)
 
 ### [Spotify](https://open.spotify.com/artist/7C6jOp5MsmuRrsFhsckSq2?si=2TWB8bRIQ7-Zl_jx6mE1Mg)
 
