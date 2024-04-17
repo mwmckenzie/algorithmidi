@@ -3,6 +3,13 @@
 
 &nbsp;
 
+## Algorhythmidi Is Now On Youtube & Spotify!
+### [Youtube](www.youtube.com/channel/UCVU-bWvPbXxodLzLDLv7sdA)
+
+### [Spotify](https://open.spotify.com/artist/7C6jOp5MsmuRrsFhsckSq2?si=2TWB8bRIQ7-Zl_jx6mE1Mg)
+
+&nbsp;
+
 ## The Future of Procedural Music Generation
 
 **Algorhythmidi** revolutionizes the realm of music creation by harnessing the power of its unique Micro Music Model (MMM) algorithm. This innovative tool grants artists and enthusiasts alike the ability to generate and visualize infinite song variations from any given MIDI file, all in real-time.
