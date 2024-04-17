@@ -32,7 +32,7 @@ The full-fledged Algorhythmidi desktop application, currently under rigorous dev
 
 ## **Demo App - A Sneak Peek into Algorithmidi's Magic**
 
-Eager to witness the MMM in action? Algorhythmidi's demo version is now in its testing phase. Stay tuned for its anticipated release in Fall 2023, which promises a glimpse into the groundbreaking functionalities the platform offers.
+Eager to witness the MMM in action? Algorhythmidi's demo version is now in its testing phase. Stay tuned for its anticipated release in Summer 2024, which promises a glimpse into the groundbreaking functionalities the platform offers.
 
 &nbsp;
 
