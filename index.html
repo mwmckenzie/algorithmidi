@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Algorhythmidi: give it one song, it writes you new ones</title>
+<meta name="description" content="Algorhythmidi learns how a song moves and writes new ones from it, played on a 3D note highway. Free, in your browser.">
+<link rel="canonical" href="https://mwmckenzie.github.io/algorithmidi/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Algorhythmidi">
+<meta property="og:description" content="Give it one song. It writes you new ones. Free, in your browser.">
+<meta property="og:url" content="https://mwmckenzie.github.io/algorithmidi/">
+<meta property="og:image" content="https://mwmckenzie.github.io/algorithmidi/images/studio.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#05070f">
+<link rel="icon" href="images/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="images/icon-180.png">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav wrap">
+  <a class="brand" href="#top"><img src="images/icon.svg" width="32" height="32" alt="">Algorhythmidi</a>
+  <nav aria-label="Page"><a href="#how">How it works</a><a href="#looks">Looks</a><a href="#listen">Listen</a></nav>
+  <a class="button small" href="https://mwmckenzie.github.io/algorhythmidi-online/">Open the app</a>
+</header>
+
+<main id="main">
+<section class="hero" id="top">
+  <video id="clip" autoplay muted loop playsinline poster="images/look-synthwave.jpg" aria-label="A generated song playing on the note highway"><source src="images/highway.webm" type="video/webm"></video>
+  <div class="hero-text wrap">
+    <h1>Give it one song.<br>It writes you new ones.</h1>
+    <p class="lead">Algorhythmidi learns how a song moves from note to note, writes a new one from it, and plays it on a 3D note highway.</p>
+    <p class="actions"><a class="button" href="https://mwmckenzie.github.io/algorhythmidi-online/">Open the app</a><a class="button ghost" href="#listen">Hear what it makes</a></p>
+    <p class="small-print">Out now. Free, in your browser: no install, no account.</p>
+  </div>
+  <button class="pause" id="pause" type="button" hidden>Pause video</button>
+</section>
+
+<section class="wrap">
+  <h2>Pick a song, press Generate</h2>
+  <p class="intro">This one began as Chopin's Fantaisie-Impromptu. Switch between the original and the new song at any time.</p>
+  <a class="shot" href="https://mwmckenzie.github.io/algorhythmidi-online/"><img src="images/studio.jpg" width="1600" height="900" alt="The studio: a new song made from Chopin's Fantaisie-Impromptu on the note highway, with the Generate panel beside it"></a>
+  <ul class="features">
+    <li><h3>45 songs included</h3><p>Bach to Joplin, ready to learn from. Or drop in MIDI files of your own.</p></li>
+    <li><h3>Every setting is yours</h3><p>45 generator settings, from memory and surprise to meter, dynamics and pedal, with limits that keep them sensible.</p></li>
+    <li><h3>Same seed, same song</h3><p>Each song has a seed. Use it again with the same settings and you get the same music, note for note.</p></li>
+    <li><h3>Compare with the original</h3><p>Switch between the original and the generated song on the same highway.</p></li>
+    <li><h3>Keep what you like</h3><p>Save songs to your library with the settings that made them, or export them as MIDI.</p></li>
+    <li><h3>Private, and works offline</h3><p>It runs entirely in your browser. Nothing is uploaded, and it works offline once loaded.</p></li>
+  </ul>
+</section>
+
+<section class="wrap split">
+  <div>
+    <h2>Stay close, or go wild</h2>
+    <p class="intro">Start from one of four styles, then change anything you like.</p>
+    <dl class="styles">
+      <div><dt>Classic</dt><dd>The original recipe.</dd></div>
+      <div><dt>Faithful</dt><dd>Long stretches of the source, joined smoothly.</dd></div>
+      <div><dt>Remix</dt><dd>Familiar bits in a new order.</dd></div>
+      <div><dt>Wild</dt><dd>Short memory, few rules.</dd></div>
+    </dl>
+    <p>Each new song tells you how it came out: how much of it matches the original, and how much freedom it had along the way. When a setting would help, you get a tip.</p>
+  </div>
+  <img class="card" src="images/card.png" width="652" height="780" loading="lazy" alt="The report on a new song: match to original 49%, blended; freedom 43%, some room">
+</section>
+
+<section class="wrap" id="how">
+  <h2>A model that trains on one song</h2>
+  <p class="intro">Large models train on huge collections of music. The <strong>Micro Music Model</strong> learns from a single song, on the spot, in your browser. Under the hood it's a Markov chain with an adjustable memory.</p>
+  <ol class="steps">
+    <li><h3>The bars</h3><p>Time signatures come first. If the song changes meter, the new one learns to as well.</p></li>
+    <li><h3>The lead part</h3><p>It looks back at the last few notes or chords, finds what came next in the original, and picks one. At a dead end it backs up and tries another way.</p></li>
+    <li><h3>The other hand</h3><p>Each step gets an accompaniment that was played under it in the original.</p></li>
+    <li><h3>The finish</h3><p>Loudness and tempo are smoothed over the joins, and pedal is added.</p></li>
+  </ol>
+</section>
+
+<section class="wrap" id="looks">
+  <h2>Fifteen looks for the highway</h2>
+  <p class="intro">Six of them here, each playing a song Algorhythmidi made. You can also build your own.</p>
+  <div class="looks">
+    <figure><img src="images/look-synthwave.jpg" width="1600" height="900" loading="lazy" alt="The Synthwave look"><figcaption><strong>Synthwave</strong> from Für Elise</figcaption></figure>
+    <figure><img src="images/look-neon.jpg" width="1600" height="900" loading="lazy" alt="The Neon look"><figcaption><strong>Neon</strong> from Maple Leaf Rag</figcaption></figure>
+    <figure><img src="images/look-inferno.jpg" width="1600" height="900" loading="lazy" alt="The Inferno look"><figcaption><strong>Inferno</strong> from Rondo alla Turca</figcaption></figure>
+    <figure><img src="images/look-crystal.jpg" width="1600" height="900" loading="lazy" alt="The Crystal look"><figcaption><strong>Crystal</strong> from Prelude in C</figcaption></figure>
+    <figure><img src="images/look-blueprint.jpg" width="1600" height="900" loading="lazy" alt="The Blueprint look"><figcaption><strong>Blueprint</strong> from Invention No. 8</figcaption></figure>
+    <figure><img src="images/look-aurora.jpg" width="1600" height="900" loading="lazy" alt="The Aurora look"><figcaption><strong>Aurora</strong> from Clair de lune</figcaption></figure>
+  </div>
+</section>
+
+<section class="wrap split devices">
+  <div>
+    <h2>Your library, on any screen</h2>
+    <p class="intro">Search and tag your songs, correct the hands and meter, and back everything up to a file. On a phone or tablet, the layout adapts.</p>
+    <img class="library" src="images/library.jpg" width="1600" height="900" loading="lazy" alt="The library, with songs, tags and details">
+  </div>
+  <div class="phones">
+    <img src="images/phone-panel.jpg" width="780" height="1560" loading="lazy" alt="The Generate panel on a phone">
+    <img src="images/phone-play.jpg" width="780" height="1560" loading="lazy" alt="A generated song playing on a phone">
+  </div>
+</section>
+
+<section class="wrap" id="listen">
+  <h2>Hear what it makes</h2>
+  <p class="intro">These recordings were made with the original desktop version of the generator.</p>
+  <div class="split listen">
+    <a class="video" href="https://www.youtube.com/watch?v=kPm2oxv6crY"><img src="https://i.ytimg.com/vi/kPm2oxv6crY/hqdefault.jpg" width="480" height="360" loading="lazy" alt=""><span>Fugue Generation in G Minor, on YouTube</span></a>
+    <div class="examples">
+      <div><h3>Pachelbel's Canon</h3><p>A 15-minute playthrough of variations on the well-known piece.</p><p class="links"><a href="https://www.bandlab.com/lt_commando/generating-pachabel-canon-03-bb776092?revId=1d99c664-f73f-ee11-b8f0-000d3a41ec20">Listen</a></p></div>
+      <div><h3>Bach's Toccata and Fugue in D minor</h3><p>Its themes and passages woven into a distinct yet familiar fugue, and a second version learned from a piano rendition.</p><p class="links"><a href="https://www.bandlab.com/lt_commando/generating-bach-toccata-and-fugue-1-a2bcb7b8?revId=ab1e56c6-ba42-ee11-b8f0-000d3a41ec20">Generation 1</a><a href="https://www.bandlab.com/post/5edc6352-d15d-ee11-9937-000d3a41ec2a">Generation 2 (piano)</a></p></div>
+      <div><h3>Bach's Inventions</h3><p>Short pieces, so the variations are easy to follow.</p><p class="links"><a href="https://www.bandlab.com/lt_commando/generating-bach-invention-08-01-b175276c?revId=04606437-244c-ee11-9937-000d3a41ec2a">Invention 8, no. 1</a><a href="https://www.bandlab.com/lt_commando/generating-bach-invention-08-02-5c494746?revId=7a604473-244c-ee11-9937-000d3a41ec2a">Invention 8, no. 2</a><a href="https://www.bandlab.com/lt_commando/generating-bach-invention-01-02-8a811cb4?revId=519da16d-274c-ee11-9937-000d3a41ec2a">Invention 1</a><a href="https://www.bandlab.com/lt_commando/generating-bach-invention-04-01-af757333?revId=d1725eff-254c-ee11-9937-000d3a41ec2a">Invention 4</a></p></div>
+      <div><h3>Oculus of the Jungle Cat</h3><p>Ride the musical tiger: a syncopated take on a classic movie track, learned once from the right hand and once from the left.</p><p class="links"><a href="https://www.bandlab.com/post/9c3902ff-ad6c-ee11-9937-000d3a41ec2a">Variation 1</a><a href="https://www.bandlab.com/post/2381a6c5-ae6c-ee11-9937-000d3a41ec2a">Variation 2</a></p></div>
+    </div>
+  </div>
+  <p class="actions"><a class="button ghost" href="https://www.youtube.com/channel/UCVU-bWvPbXxodLzLDLv7sdA">YouTube channel</a><a class="button ghost" href="https://open.spotify.com/artist/7C6jOp5MsmuRrsFhsckSq2">Spotify</a></p>
+  <h3 class="sub">The Symphony of Variations</h3>
+  <p class="intro">80 songs in 14 collections on BandLab, close to 12 hours of music.</p>
+  <ul class="collections">
+    <li><a href="https://www.bandlab.com/lt_commando/collections/99b81844-a13d-ee11-b8f0-000d3a41ec20">Bach<span>25 songs</span></a></li>
+    <li><a href="https://www.bandlab.com/lt_commando/collections/f4edb793-933f-ee11-b8f0-000d3a41ec20">Beethoven<span>14 songs</span></a></li>
+    <li><a href="https://www.bandlab.com/lt_commando/collections/06b849a1-294c-ee11-9937-000d3a41ec2a">Jazz<span>8 songs</span></a></li>
+    <li><a href="https://www.bandlab.com/lt_commando/collections/85bd1b56-205f-ee11-9937-000d3a41ec2a">Modern covers<span>7 songs</span></a></li>
+    <li><a href="https://www.bandlab.com/lt_commando/collections/ec1d284e-065f-ee11-9937-000d3a41ec2a">Mozart<span>4 songs</span></a></li>
+    <li><a href="https://www.bandlab.com/lt_commando/collections/af86b037-1d62-ee11-9937-000d3a41ec2a">Vivaldi<span>4 songs</span></a></li>
+    <li><a href="https://www.bandlab.com/lt_commando/collections/13f3cefd-3560-ee11-9937-000d3a41ec2a">Chopin<span>3 songs</span></a></li>
+    <li><a href="https://www.bandlab.com/lt_commando/collections/eed0649d-8241-ee11-b8f0-000d3a41ec20">Pachelbel<span>3 songs</span></a></li>
+    <li><a href="https://www.bandlab.com/lt_commando/collections/5cd326cb-3965-ee11-9937-000d3a41ec2a">Soundtracks<span>3 songs</span></a></li>
+    <li><a href="https://www.bandlab.com/lt_commando/collections/743e07c5-3260-ee11-9937-000d3a41ec2a">Traditions &amp; holidays<span>3 songs</span></a></li>
+    <li><a href="https://www.bandlab.com/lt_commando/collections/28aadae2-834a-ee11-9937-000d3a41ec2a">Joplin<span>2 songs</span></a></li>
+    <li><a href="https://www.bandlab.com/lt_commando/collections/92aaae3f-fa5e-ee11-9937-000d3a41ec2a">Liszt<span>2 songs</span></a></li>
+    <li><a href="https://www.bandlab.com/lt_commando/collections/b031a557-fa5e-ee11-9937-000d3a41ec2a">Brahms<span>1 song</span></a></li>
+    <li><a href="https://www.bandlab.com/lt_commando/collections/d94ea63e-ef73-ee11-9937-000d3a41ec2a">Rachmaninov<span>1 song</span></a></li>
+  </ul>
+</section>
+
+<section class="wrap last">
+  <h2>What will your song turn into?</h2>
+  <p class="actions"><a class="button" href="https://mwmckenzie.github.io/algorhythmidi-online/">Open the app</a></p>
+</section>
+</main>
+
+<footer class="wrap">
+  <p>© 2026 Matthew McKenzie</p>
+  <p><a href="https://github.com/mwmckenzie/algorhythmidi-online">App source code</a><a href="https://github.com/mwmckenzie/algorithmidi">This page on GitHub</a></p>
+</footer>
+<script>
+// Moving pictures need a way to stop, and none play for those who ask for less motion.
+const clip = document.getElementById('clip')
+const pause = document.getElementById('pause')
+const label = () => (pause.textContent = clip.paused ? 'Play video' : 'Pause video')
+if (matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  clip.autoplay = false
+  clip.pause()
+}
+clip.addEventListener('play', label)
+clip.addEventListener('pause', label)
+pause.addEventListener('click', () => (clip.paused ? clip.play() : clip.pause()))
+pause.hidden = false
+label()
+</script>
+</body>
+</html>
