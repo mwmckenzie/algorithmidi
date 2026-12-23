@@ -88,42 +88,11 @@ The more a song repeats and varies its own ideas, the more there is to recombine
 
 ## Listen
 
+**[▶ Press play on the website](https://mwmckenzie.github.io/algorithmidi/#listen):** 49 songs, almost 6 hours of music, with no account needed. They're learned from Bach, Beethoven, Mozart, Pachelbel, Vivaldi, Joplin, Liszt, Chopin, Brahms and Rachmaninov, and were made with the original desktop version of the generator.
+
+Algorhythmidi is also on **[YouTube](https://www.youtube.com/channel/UCVU-bWvPbXxodLzLDLv7sdA)** and **[Spotify](https://open.spotify.com/artist/7C6jOp5MsmuRrsFhsckSq2)**.
+
 [![Fugue Generation in G Minor, on YouTube](https://i.ytimg.com/vi/kPm2oxv6crY/hqdefault.jpg)](https://www.youtube.com/watch?v=kPm2oxv6crY)
-
-Algorhythmidi's music is on **[YouTube](https://www.youtube.com/channel/UCVU-bWvPbXxodLzLDLv7sdA)** and **[Spotify](https://open.spotify.com/artist/7C6jOp5MsmuRrsFhsckSq2)**. The recordings below were made with the original desktop version of the generator.
-
-**Pachelbel's Canon.** A 15-minute playthrough of variations on the well-known piece.<br>
-[Listen](https://www.bandlab.com/lt_commando/generating-pachabel-canon-03-bb776092?revId=1d99c664-f73f-ee11-b8f0-000d3a41ec20)
-
-**Bach's Toccata and Fugue in D minor.** Its themes and passages woven into a distinct yet familiar fugue, and a second version learned from a piano rendition.<br>
-[Generation 1](https://www.bandlab.com/lt_commando/generating-bach-toccata-and-fugue-1-a2bcb7b8?revId=ab1e56c6-ba42-ee11-b8f0-000d3a41ec20) · [Generation 2 (piano)](https://www.bandlab.com/post/5edc6352-d15d-ee11-9937-000d3a41ec2a)
-
-**Bach's Inventions.** Short pieces, so the variations are easy to follow.<br>
-[Invention 8, no. 1](https://www.bandlab.com/lt_commando/generating-bach-invention-08-01-b175276c?revId=04606437-244c-ee11-9937-000d3a41ec2a) · [Invention 8, no. 2](https://www.bandlab.com/lt_commando/generating-bach-invention-08-02-5c494746?revId=7a604473-244c-ee11-9937-000d3a41ec2a) · [Invention 1](https://www.bandlab.com/lt_commando/generating-bach-invention-01-02-8a811cb4?revId=519da16d-274c-ee11-9937-000d3a41ec2a) · [Invention 4](https://www.bandlab.com/lt_commando/generating-bach-invention-04-01-af757333?revId=d1725eff-254c-ee11-9937-000d3a41ec2a)
-
-**Oculus of the Jungle Cat.** Ride the musical tiger: a syncopated take on a classic movie track, learned once from the right hand and once from the left.<br>
-[Variation 1](https://www.bandlab.com/post/9c3902ff-ad6c-ee11-9937-000d3a41ec2a) · [Variation 2](https://www.bandlab.com/post/2381a6c5-ae6c-ee11-9937-000d3a41ec2a)
-
-### The Symphony of Variations
-
-80 songs in 14 collections on BandLab, close to 12 hours of music.
-
-| Collection | Songs |
-|---|---|
-| [Bach](https://www.bandlab.com/lt_commando/collections/99b81844-a13d-ee11-b8f0-000d3a41ec20) | 25 |
-| [Beethoven](https://www.bandlab.com/lt_commando/collections/f4edb793-933f-ee11-b8f0-000d3a41ec20) | 14 |
-| [Jazz](https://www.bandlab.com/lt_commando/collections/06b849a1-294c-ee11-9937-000d3a41ec2a) | 8 |
-| [Modern covers](https://www.bandlab.com/lt_commando/collections/85bd1b56-205f-ee11-9937-000d3a41ec2a) | 7 |
-| [Mozart](https://www.bandlab.com/lt_commando/collections/ec1d284e-065f-ee11-9937-000d3a41ec2a) | 4 |
-| [Vivaldi](https://www.bandlab.com/lt_commando/collections/af86b037-1d62-ee11-9937-000d3a41ec2a) | 4 |
-| [Chopin](https://www.bandlab.com/lt_commando/collections/13f3cefd-3560-ee11-9937-000d3a41ec2a) | 3 |
-| [Pachelbel](https://www.bandlab.com/lt_commando/collections/eed0649d-8241-ee11-b8f0-000d3a41ec20) | 3 |
-| [Soundtracks](https://www.bandlab.com/lt_commando/collections/5cd326cb-3965-ee11-9937-000d3a41ec2a) | 3 |
-| [Traditions & holidays](https://www.bandlab.com/lt_commando/collections/743e07c5-3260-ee11-9937-000d3a41ec2a) | 3 |
-| [Joplin](https://www.bandlab.com/lt_commando/collections/28aadae2-834a-ee11-9937-000d3a41ec2a) | 2 |
-| [Liszt](https://www.bandlab.com/lt_commando/collections/92aaae3f-fa5e-ee11-9937-000d3a41ec2a) | 2 |
-| [Brahms](https://www.bandlab.com/lt_commando/collections/b031a557-fa5e-ee11-9937-000d3a41ec2a) | 1 |
-| [Rachmaninov](https://www.bandlab.com/lt_commando/collections/d94ea63e-ef73-ee11-9937-000d3a41ec2a) | 1 |
 
 ## About this repository
 
